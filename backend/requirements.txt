@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+email-validator
+sqlalchemy
+pymysql
+langchain
+langgraph
+langchain-google-genai
+google-genai
+httpx
+python-multipart
+pytest
