@@ -131,3 +131,4 @@ npm run build
 ```
 
 API tests use an isolated SQLite test database; they do not require or modify the configured MySQL database. The test suite checks patient validation, doctor and hospital-information reads, booking availability and duplicate-slot rejection, cancellation, rescheduling, appointment filters, conversation persistence, and CORS.
+
